@@ -1,0 +1,2468 @@
+*,
+::before,
+::after {
+  box-sizing: border-box;
+}
+
+:where(ul, ol):where([class]) {
+  padding-left: 0;
+}
+
+body,
+:where(blockquote, figure, fieldset):where([class]) {
+  margin: 0;
+}
+
+:where(h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol,
+dl):where([class]) {
+  margin-block: 0;
+}
+
+:where(dd[class]) {
+  margin-left: 0;
+}
+
+:where(fieldset[class]) {
+  padding: 0;
+  border: none;
+}
+
+:where(ul[class]) {
+  list-style: none;
+}
+
+:where(address[class]) {
+  font-style: normal;
+}
+
+p {
+  --paragraphMarginBottom: 24px;
+  margin-block: 0;
+}
+
+p:where(:not([class]):not(:last-child)) {
+  margin-bottom: var(--paragraphMarginBottom);
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+}
+
+html {
+  height: 100%;
+  scrollbar-gutter: stable;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100%;
+  line-height: 1.5;
+}
+
+a:where([class]) {
+  display: inline-flex;
+}
+
+button,
+label {
+  cursor: pointer;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:where([fill]:not([fill=none],
+[fill^=url])) {
+  fill: currentColor;
+}
+
+:where([stroke]:not([stroke=none],
+[stroke^=url])) {
+  stroke: currentColor;
+}
+
+svg * {
+  transition-property: fill, stroke;
+}
+
+:where(table) {
+  border-collapse: collapse;
+  border-color: currentColor;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+:root {
+  --primary-color-dark-blue: rgba(4, 56, 115, 1);
+  --primary-color-light-blue: rgba(79, 156, 249, 1);
+  --primary-color-light-blue-hover: rgb(105, 172, 254);
+  --secondary-color-light-yellow: rgba(255, 228, 146, 1);
+  --secondary-color-light-yellow-hover: rgb(254, 233, 169);
+  --secondary-color-light-blue-alt: rgba(167, 206, 252, 1);
+  --secondary-color-white: #FFFFFF;
+  --secondary-color-black: rgba(33, 37, 41, 1);
+  --border-radius-small: 6px;
+  --border-radius: 8px;
+  --border-radius-large: 10px;
+  --shadow: 0px 4px 50px 0px rgba(0, 0, 0, 0.08);
+  --shadow-client: 15px 10px 50px 0px rgba(0, 0, 0, 0.1);
+  --container-width: 1480px;
+  --container-padding-x: 20px;
+  --transition-duration: 0.2s;
+}
+
+.container {
+  max-width: calc(var(--container-width) + var(--container-padding-x) * 2);
+  margin-inline: auto;
+  padding-inline: var(--container-width-x);
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  border: 0 !important;
+  padding: 0 !important;
+  white-space: nowrap !important;
+  clip-path: inset(100%) !important;
+  clip: rect(0 0 0 0) !important;
+  overflow: hidden !important;
+}
+
+a,
+button,
+input,
+textarea,
+svg * {
+  transition-duration: var(--transition-duration);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+section {
+  padding: 140px 0px 140px 0px;
+}
+
+svg {
+  stroke: var(--secondary-color-white);
+}
+
+header {
+  background-color: var(--primary-color-dark-blue);
+}
+header .header-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0px;
+}
+header .header__logo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+header .header__logo .header__logo-link {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 34px;
+  letter-spacing: 0%;
+}
+header .header__nav {
+  display: flex;
+  flex-direction: row;
+  gap: 55px;
+}
+header .header__nav .header__nav-list {
+  display: flex;
+  flex-direction: row;
+  gap: 32px;
+}
+header .header__nav .header__nav-list .header__nav-item {
+  display: flex;
+  gap: 10px;
+  flex-direction: row;
+  align-items: center;
+}
+header .header__nav .header__nav-list .header__nav-item .header__item-link {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Medium;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+  letter-spacing: 0%;
+}
+header .header__nav .header__nav-buttons {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+}
+header .header__nav .header__nav-buttons .header__nav-button-login {
+  padding: 16px 40px 16px 40px;
+  border-radius: var(--border-radius);
+  background-color: var(--secondary-color-light-yellow);
+  border: none;
+  font-family: "Inter";
+  font-style: Medium;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+  letter-spacing: -2%;
+}
+header .header__nav .header__nav-buttons .header__try-button {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 16px 24px 16px 24px;
+  border-radius: var(--border-radius);
+  background-color: var(--primary-color-light-blue);
+  border: none;
+  font-family: "Inter";
+  font-style: Medium;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+  letter-spacing: -2%;
+  color: var(--secondary-color-white);
+}
+header .header__nav .header__nav-buttons .header__try-button:hover {
+  background-color: var(--primary-color-light-blue-hover);
+}
+header .header__nav .header__nav-buttons .header__nav-button-login:hover {
+  background-color: var(--secondary-color-light-yellow-hover);
+}
+header .header__nav .header__nav-buttons .header__try-icon {
+  stroke: var(--secondary-color-white);
+}
+header .header__nav .burger-typecheck {
+  display: none;
+}
+header .header__nav .header__burger-nav-list {
+  display: none;
+}
+header .header__nav #burger-toggle {
+  display: none;
+}
+
+.main__hero {
+  background-color: var(--primary-color-dark-blue);
+  background-image: url(../images/lines.png);
+  background-repeat: no-repeat;
+  background-size: auto;
+}
+.main__hero .main__hero-container .main__hero-title {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 77px;
+  letter-spacing: -2%;
+}
+.main__hero .main__hero-container .main__hero-text {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: -2%;
+}
+
+.main__hero {
+  background-color: var(--primary-color-dark-blue);
+  background-image: url(../images/lines.png);
+  background-repeat: no-repeat;
+  background-size: auto;
+}
+.main__hero .main__hero-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.main__hero .main__hero-container .main__hero-info {
+  display: flex;
+  gap: 24px;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.main__hero .main__hero-container .main__hero-info .main__hero-title {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 77px;
+  letter-spacing: -2%;
+}
+.main__hero .main__hero-container .main__hero-info .main__hero-text {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: -2%;
+}
+.main__hero .main__hero-container .main__hero-info .main__try-button {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 16px 24px 16px 24px;
+  border-radius: var(--border-radius);
+  background-color: var(--primary-color-light-blue);
+  border: none;
+  margin-top: 36px;
+  font-family: "Inter";
+  font-style: Medium;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+  letter-spacing: -2%;
+  color: var(--secondary-color-white);
+}
+.main__hero .main__hero-container .main__hero-info .main__try-button:hover {
+  background-color: var(--primary-color-light-blue-hover);
+}
+.main__hero .main__hero-container .main__hero-info .main__try-icon {
+  stroke: var(--secondary-color-white);
+}
+.main__hero .main__hero-container .main__hero-block {
+  background-color: var(--secondary-color-light-blue-alt);
+  height: 549px;
+  width: 100%;
+  max-width: 824px;
+}
+
+.main__management .main__management-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 100px;
+}
+.main__management .main__management-container .main__management-project {
+  display: flex;
+  flex-direction: row;
+  gap: 60px;
+  align-items: center;
+}
+.main__management .main__management-container .main__management-project .main__management-project-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+.main__management .main__management-container .main__management-project .main__project-title {
+  color: var(--secondary-color-black);
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 87px;
+  letter-spacing: -2%;
+  background-image: url(../images/text_underline1.png);
+  background-repeat: no-repeat;
+  background-position: 0px 115px;
+}
+.main__management .main__management-container .main__management-project .main__project-text {
+  color: var(--secondary-color-black);
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: -2%;
+}
+.main__management .main__management-container .main__management-project .main__project-button {
+  color: var(--secondary-color-white);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 20px 40px 20px 40px;
+  border-radius: var(--border-radius);
+  background-color: var(--primary-color-light-blue);
+  border: none;
+  margin-top: 36px;
+  font-family: "Inter";
+  font-style: Medium;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+  letter-spacing: -2%;
+}
+.main__management .main__management-container .main__management-project .main__project-button:hover {
+  background-color: var(--primary-color-light-blue-hover);
+}
+.main__management .main__management-container .main__management-project .main__project-icon {
+  stroke: white;
+}
+.main__management .main__management-container .main__management-project .main__project-block {
+  background-color: var(--secondary-color-light-blue-alt);
+  height: 547px;
+  width: 100%;
+  max-width: 748px;
+}
+.main__management .main__management-container .main__management-work {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+  flex-direction: row-reverse;
+}
+.main__management .main__management-container .main__management-work .main__management-work-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 25px;
+}
+.main__management .main__management-container .main__management-work .main__work-title {
+  color: var(--secondary-color-black);
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 87px;
+  letter-spacing: -2%;
+  background-image: url(../images/text_underline2.png);
+  background-repeat: no-repeat;
+  background-position: 180px 60px;
+}
+.main__management .main__management-container .main__management-work .main__work-text {
+  color: var(--secondary-color-black);
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: -2%;
+}
+.main__management .main__management-container .main__management-work .main__project-button {
+  color: var(--secondary-color-white);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 20px 40px 20px 40px;
+  border-radius: var(--border-radius);
+  background-color: var(--primary-color-light-blue);
+  border: none;
+  margin-top: 36px;
+  font-family: "Inter";
+  font-style: Medium;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+  letter-spacing: -2%;
+}
+.main__management .main__management-container .main__management-work .main__project-button:hover {
+  background-color: var(--primary-color-light-blue-hover);
+}
+.main__management .main__management-container .main__management-work .main__project-icon {
+  stroke: var(--secondary-color-white);
+}
+
+.main__extension {
+  background-color: var(--primary-color-dark-blue);
+}
+.main__extension .main__extension-container {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  gap: 100px;
+}
+.main__extension .main__extension-container .main__extension-info {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 24px;
+}
+.main__extension .main__extension-container .main__extension-info .main__extension-title {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 87px;
+  letter-spacing: -2%;
+  background-image: url(../images/text_underline2.png);
+  background-repeat: no-repeat;
+  background-position: 245px 55px;
+}
+.main__extension .main__extension-container .main__extension-info .main__extension-text {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: -2%;
+}
+.main__extension .main__extension-container .main__extension-info .main__project-button {
+  color: var(--secondary-color-white);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 20px 40px 20px 40px;
+  border-radius: var(--border-radius);
+  background-color: var(--primary-color-light-blue);
+  border: none;
+  margin-top: 36px;
+  font-family: "Inter";
+  font-style: Medium;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+  letter-spacing: -2%;
+}
+.main__extension .main__extension-container .main__extension-info .main__project-button:hover {
+  background-color: var(--primary-color-light-blue-hover);
+}
+.main__extension .main__extension-container .main__extension-block {
+  background-color: var(--secondary-color-light-blue-alt);
+  height: 479px;
+  width: 100%;
+  max-width: 686px;
+}
+
+.main__customise .main__customise-container {
+  display: flex;
+  align-items: center;
+  flex-direction: row-reverse;
+  gap: 100px;
+}
+.main__customise .main__customise-container .main__customise-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+.main__customise .main__customise-container .main__customise-info .main__customise-title {
+  color: var(--secondary-color-black);
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 87px;
+  letter-spacing: -2%;
+  background-image: url(../images/text_underline3.png);
+  background-repeat: no-repeat;
+  background-position: -30px 114px;
+}
+.main__customise .main__customise-container .main__customise-info .main__customise-text {
+  color: var(--secondary-color-black);
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: -2%;
+}
+.main__customise .main__customise-container .main__customise-info .main__project-button {
+  color: var(--secondary-color-white);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 20px 40px 20px 40px;
+  border-radius: var(--border-radius);
+  background-color: var(--primary-color-light-blue);
+  border: none;
+  margin-top: 36px;
+  font-family: "Inter";
+  font-style: Medium;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+  letter-spacing: -2%;
+}
+.main__customise .main__customise-container .main__customise-info .main__project-button:hover {
+  background-color: var(--primary-color-light-blue-hover);
+}
+.main__customise .main__customise-container .main__customise-block {
+  background-color: var(--secondary-color-light-blue-alt);
+  height: 532px;
+  width: 100%;
+  max-width: 714px;
+}
+
+.main__plan .main__plan-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+}
+.main__plan .main__plan-container .main__plan-info {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+.main__plan .main__plan-container .main__plan-info .main__plan-title {
+  color: var(--secondary-color-black);
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 87px;
+  letter-spacing: -2%;
+  background-image: url(../images/text_underline4.png);
+  background-repeat: no-repeat;
+  background-position: 270px 60px;
+}
+.main__plan .main__plan-container .main__plan-info .main__plan-text {
+  color: var(--secondary-color-black);
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: -2%;
+}
+.main__plan .main__plan-container .main__plan-plans {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+.main__plan .main__plan-container .main__plan-plans .main__plan-box {
+  border: 1px solid var(--secondary-color-light-yellow);
+  border-radius: 10px;
+  padding: 40px 44px;
+  box-shadow: var(--shadow);
+}
+.main__plan .main__plan-container .main__plan-plans .main__plan-box .main__box-button {
+  padding: 16px 40px;
+  border-color: var(--secondary-color-light-yellow);
+  background-color: inherit;
+  color: var(--secondary-color-black);
+  font-family: "Inter";
+  font-style: Medium;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 19px;
+  letter-spacing: -2%;
+  margin-top: 25px;
+  border-radius: var(--border-radius);
+}
+.main__plan .main__plan-container .main__plan-plans .main__plan-box .main__box-button:hover {
+  background-color: var(--secondary-color-light-yellow-hover);
+}
+.main__plan .main__plan-container .main__plan-plans .main__plan-box .main__plan-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 25px;
+}
+.main__plan .main__plan-container .main__plan-plans .main__plan-box .main__plan-info .main__box-title {
+  color: var(--secondary-color-black);
+  font-family: "Inter";
+  font-style: Semi Bold;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 36px;
+  letter-spacing: 0%;
+}
+.main__plan .main__plan-container .main__plan-plans .main__plan-box .main__plan-info .main__box-price {
+  color: var(--secondary-color-black);
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 44px;
+  letter-spacing: -2%;
+}
+.main__plan .main__plan-container .main__plan-plans .main__plan-box .main__plan-info .main__box-text {
+  color: var(--secondary-color-black);
+  font-family: "Inter";
+  font-style: Medium;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+  letter-spacing: -2%;
+  margin-bottom: 25px;
+}
+.main__plan .main__plan-container .main__plan-plans .main__plan-box .main__box-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+.main__plan .main__plan-container .main__plan-plans .main__plan-box .main__box-list .main__box-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 19px;
+}
+.main__plan .main__plan-container .main__plan-plans .main__plan-box .main__box-list .main__box-item .main__box-span {
+  color: var(--secondary-color-black);
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: -2%;
+}
+.main__plan .main__plan-container .main__plan-plans .main__plan-box .main__box-list .main__box-item .main__box-icon {
+  stroke: var(--secondary-color-black);
+}
+.main__plan .main__plan-container .main__plan-plans .main__plan-box-active {
+  background-color: var(--primary-color-dark-blue);
+  color: var(--secondary-color-white);
+  padding: 80px 44px;
+}
+.main__plan .main__plan-container .main__plan-plans .main__plan-box-active .main__box-button-active {
+  padding: 16px 40px;
+  border: none;
+  background-color: var(--primary-color-light-blue);
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Medium;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 19px;
+  letter-spacing: -2%;
+  margin-top: 25px;
+  border-radius: var(--border-radius);
+}
+.main__plan .main__plan-container .main__plan-plans .main__plan-box-active .main__box-button-active:hover {
+  background-color: var(--primary-color-light-blue-hover);
+}
+.main__plan .main__plan-container .main__plan-plans .main__plan-box-active .main__box-title-active {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Semi Bold;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 36px;
+  letter-spacing: 0%;
+}
+.main__plan .main__plan-container .main__plan-plans .main__plan-box-active .main__box-price-active {
+  color: var(--secondary-color-light-yellow);
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 44px;
+  letter-spacing: -2%;
+}
+.main__plan .main__plan-container .main__plan-plans .main__plan-box-active .main__box-text-active {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Medium;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+  letter-spacing: -2%;
+  margin-bottom: 25px;
+}
+.main__plan .main__plan-container .main__plan-plans .main__plan-box-active .main__box-list .main__box-item .main__box-span-active {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Medium;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+  letter-spacing: -2%;
+}
+.main__plan .main__plan-container .main__plan-plans .main__plan-box-active .main__box-list .main__box-item .main__box-icon-active {
+  stroke: var(--secondary-color-light-yellow);
+}
+
+.main__everywhere {
+  background-color: var(--primary-color-dark-blue);
+  background-image: url(../images/background-everywhere.png);
+  background-repeat: no-repeat;
+  background-position: -270px -70px;
+}
+.main__everywhere .main__everywhere-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+.main__everywhere .main__everywhere-container .main__everywhere-title {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 87px;
+  letter-spacing: -2%;
+  background-image: url(../images/text_underline-blue.png);
+  background-repeat: no-repeat;
+  background-position: 700px 65px;
+}
+.main__everywhere .main__everywhere-container .main__everywhere-text {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: -2%;
+  text-align: center;
+}
+.main__everywhere .main__everywhere-container .main__everywhere-button {
+  color: var(--secondary-color-white);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 20px 40px 20px 40px;
+  border-radius: var(--border-radius);
+  background-color: var(--primary-color-light-blue);
+  border: none;
+  margin-top: 36px;
+  font-family: "Inter";
+  font-style: Medium;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+  letter-spacing: -2%;
+}
+.main__everywhere .main__everywhere-container .main__everywhere-button:hover {
+  background-color: var(--primary-color-light-blue-hover);
+}
+.main__everywhere .main__everywhere-container .main__everywhere-icon {
+  stroke: var(--secondary-color-white);
+}
+
+.main__protect .main__protect-container {
+  display: flex;
+  align-items: center;
+}
+.main__protect .main__protect-container .main__protect-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+.main__protect .main__protect-container .main__protect-info .main__protect-title {
+  color: var(--secondary-color-black);
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 87px;
+  letter-spacing: -2%;
+  background-image: url(../images/text_underline5.png);
+  background-repeat: no-repeat;
+  background-position: 200px 60px;
+}
+.main__protect .main__protect-container .main__protect-info .main__protect-text {
+  color: var(--secondary-color-black);
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: -2%;
+}
+.main__protect .main__protect-container .main__protect-info .main__protect-button {
+  color: var(--secondary-color-white);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 20px 40px 20px 40px;
+  border-radius: var(--border-radius);
+  background-color: var(--primary-color-light-blue);
+  border: none;
+  margin-top: 36px;
+  font-family: "Inter";
+  font-style: Medium;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+  letter-spacing: -2%;
+}
+.main__protect .main__protect-container .main__protect-info .main__protect-button:hover {
+  background-color: var(--primary-color-light-blue-hover);
+}
+
+.main__sponsors .main__sponsors-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+}
+.main__sponsors .main__sponsors-container .main__sponsors-title {
+  color: var(--secondary-color-black);
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 87px;
+  letter-spacing: -2%;
+  background-image: url(../images/text_underline5.png);
+  background-repeat: no-repeat;
+  background-position: 130px 60px;
+}
+.main__sponsors .main__sponsors-container .main__sponsors-sponsors {
+  display: flex;
+  gap: 215px;
+}
+
+.main__favorite {
+  background-color: var(--primary-color-dark-blue);
+  background-image: url(../images/lines.png);
+  background-repeat: no-repeat;
+  background-position: 0px 80px;
+}
+.main__favorite .main__favorite-container {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 100px;
+  align-items: center;
+}
+.main__favorite .main__favorite-container .main__favorite-info {
+  display: flex;
+  gap: 24px;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.main__favorite .main__favorite-container .main__favorite-info .main__favorite-title {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 87px;
+  letter-spacing: -2%;
+}
+.main__favorite .main__favorite-container .main__favorite-info .main__favorite-text {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: -2%;
+}
+.main__favorite .main__favorite-container .main__favorite-button {
+  color: var(--secondary-color-white);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 20px 40px 20px 40px;
+  border-radius: var(--border-radius);
+  background-color: var(--primary-color-light-blue);
+  border: none;
+  margin-top: 36px;
+  font-family: "Inter";
+  font-style: Medium;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+  letter-spacing: -2%;
+}
+.main__favorite .main__favorite-container .main__favorite-button:hover {
+  background-color: var(--primary-color-light-blue-hover);
+}
+
+.main__clients .main__clients-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.main__clients .main__clients-container .main__clients-title {
+  color: var(--secondary-color-black);
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 70px;
+  font-weight: 700;
+  line-height: 84px;
+  letter-spacing: 0%;
+  margin-bottom: 60px;
+}
+.main__clients .main__clients-container .main__clients-boxs {
+  display: flex;
+  gap: 32px;
+}
+.main__clients .main__clients-container .main__clients-boxs .main__clients-box {
+  background-color: var(--primary-color-light-blue);
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  border-radius: 10px;
+  box-shadow: var(--shadow-client);
+}
+.main__clients .main__clients-container .main__clients-boxs .main__clients-box .main__clients-info {
+  display: flex;
+  gap: 32px;
+  flex-direction: column;
+  border-bottom: 1px solid var(--secondary-color-white);
+  padding-bottom: 40px;
+}
+.main__clients .main__clients-container .main__clients-boxs .main__clients-box .main__clients-info .main__clients-text {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: -2%;
+}
+.main__clients .main__clients-container .main__clients-boxs .main__clients-box .main__clients-info .main__client-image {
+  stroke: var(--secondary-color-white);
+  fill: var(--secondary-color-white);
+}
+.main__clients .main__clients-container .main__clients-boxs .main__clients-box .main__client {
+  display: flex;
+  gap: 42px;
+}
+.main__clients .main__clients-container .main__clients-boxs .main__clients-box .main__client .main__client-img {
+  max-width: 95px;
+  max-height: 95px;
+}
+.main__clients .main__clients-container .main__clients-boxs .main__clients-box .main__client .main__client-information {
+  display: flex;
+  gap: 15px;
+  flex-direction: column;
+}
+.main__clients .main__clients-container .main__clients-boxs .main__clients-box .main__client .main__client-information .main__client-name {
+  color: var(--secondary-color-black);
+  font-family: "Inter";
+  font-style: Semi Bold;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 36px;
+  letter-spacing: 0%;
+}
+.main__clients .main__clients-container .main__clients-boxs .main__clients-box .main__client .main__client-information .main__client-text {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: -2%;
+}
+.main__clients .main__clients-container .main__clients-boxs .main__clients-box:hover {
+  background-color: var(--secondary-color-white);
+}
+.main__clients .main__clients-container .main__clients-boxs .main__clients-box:hover .main__clients-info {
+  border-bottom: 1px solid var(--secondary-color-black);
+}
+.main__clients .main__clients-container .main__clients-boxs .main__clients-box:hover .main__clients-info .main__clients-text {
+  color: var(--secondary-color-dark);
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: -2%;
+}
+.main__clients .main__clients-container .main__clients-boxs .main__clients-box:hover .main__clients-info .main__client-image {
+  stroke: var(--primary-color-dark-blue);
+  fill: var(--primary-color-dark-blue);
+}
+.main__clients .main__clients-container .main__clients-boxs .main__clients-box:hover .main__client .main__client-information .main__client-text {
+  color: var(--secondary-color-black);
+}
+
+.main__start {
+  background-color: var(--primary-color-dark-blue);
+}
+.main__start .main__start-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.main__start .main__start-container .main__start-info {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  flex-direction: column;
+}
+.main__start .main__start-container .main__start-info .main__start-title {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 87px;
+  letter-spacing: -2%;
+}
+.main__start .main__start-container .main__start-info .main__start-text {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 32px;
+  letter-spacing: -2%;
+}
+.main__start .main__start-container .main__start-sales {
+  display: flex;
+  gap: 40px;
+  flex-direction: column;
+  align-items: center;
+}
+.main__start .main__start-container .main__start-sales .main__start-company {
+  display: flex;
+  gap: 40px;
+  flex-direction: row;
+}
+.main__start .main__start-container .main__start-sales .main__start-company .main__start-icon {
+  fill: var(--secondary-color-white);
+  stroke: var(--secondary-color-white);
+}
+.main__start .main__start-container .main__start-sales .main__start-button {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Medium;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+  letter-spacing: -2%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 20px 40px 20px 40px;
+  border-radius: var(--border-radius);
+  background-color: var(--primary-color-light-blue);
+  border: none;
+  margin-top: 40px;
+}
+.main__start .main__start-container .main__start-sales .main__start-button:hover {
+  background-color: var(--primary-color-light-blue-hover);
+}
+.main__start .main__start-container .main__start-sales .main__start-ad {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 32px;
+  letter-spacing: -2%;
+}
+
+.footer {
+  background-color: var(--primary-color-dark-blue);
+}
+.footer .footer__container {
+  display: flex;
+  color: var(--secondary-color-white);
+  flex-direction: column;
+  gap: 75px;
+}
+.footer .footer__container .footer__start {
+  display: flex;
+  gap: 100px;
+}
+.footer .footer__container .footer__start .footer__details {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  max-width: 205px;
+}
+.footer .footer__container .footer__start .footer__details .footer__logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.footer .footer__container .footer__start .footer__details .footer__logo .footer__logo-link {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 34px;
+  letter-spacing: 0%;
+}
+.footer .footer__container .footer__start .footer__details .footer__text {
+  color: var(--secondary-color-white);
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: -2%;
+}
+.footer .footer__container .footer__start .footer__details-product {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  max-width: 205px;
+}
+.footer .footer__container .footer__start .footer__details-product .footer__product-title {
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+  letter-spacing: -2%;
+}
+.footer .footer__container .footer__start .footer__details-product .footer__product-link {
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: -2%;
+}
+.footer .footer__container .footer__start .footer__details-product .footer__product-link:hover {
+  color: var(--secondary-color-light-yellow);
+}
+.footer .footer__container .footer__start .footer__details-resources {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  max-width: 205px;
+}
+.footer .footer__container .footer__start .footer__details-resources .footer__resources-title {
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+  letter-spacing: -2%;
+}
+.footer .footer__container .footer__start .footer__details-resources .footer__resources-link {
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: -2%;
+}
+.footer .footer__container .footer__start .footer__details-resources .footer__resources-link:hover {
+  color: var(--secondary-color-light-yellow);
+}
+.footer .footer__container .footer__start .footer__details-company {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  max-width: 205px;
+}
+.footer .footer__container .footer__start .footer__details-company .footer__company-title {
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+  letter-spacing: -2%;
+}
+.footer .footer__container .footer__start .footer__details-company .footer__company-link {
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: -2%;
+}
+.footer .footer__container .footer__start .footer__details-company .footer__company-link:hover {
+  color: var(--secondary-color-light-yellow);
+}
+.footer .footer__container .footer__start .footer__details-tryit {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+  align-items: flex-start;
+}
+.footer .footer__container .footer__start .footer__details-tryit .footer__tryit-title {
+  font-family: "Inter";
+  font-style: Bold;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 36px;
+  letter-spacing: -2%;
+}
+.footer .footer__container .footer__start .footer__details-tryit .footer__tryit-text {
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: -2%;
+}
+.footer .footer__container .footer__start .footer__details-tryit .footer__tryit-button {
+  color: var(--secondary-color-white);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 20px 40px 20px 40px;
+  border-radius: var(--border-radius);
+  background-color: var(--primary-color-light-blue);
+  border: none;
+  font-family: "Inter";
+  font-style: Medium;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+  letter-spacing: -2%;
+}
+.footer .footer__container .footer__start .footer__details-tryit .footer__tryit-button:hover {
+  background-color: var(--primary-color-light-blue-hover);
+}
+.footer .footer__container .footer_breakline {
+  border: 1px solid rgb(46, 78, 115);
+  width: 100%;
+  height: 2;
+}
+.footer .footer__container .footer__end {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 32px;
+}
+.footer .footer__container .footer__end .footer__end-terms {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+.footer .footer__container .footer__end .footer__end-terms .footer__end-link {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-family: "Inter";
+  font-style: Regular;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: -2%;
+}
+.footer .footer__container .footer__end .footer__end-links {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+.footer .footer__container .footer__end .footer__end-links .footer__end-icon {
+  fill: white;
+  stroke: white;
+}
+
+@media (max-width: 1600px) {
+  header .header-container {
+    padding: 16px 32px 16px 32px;
+  }
+  header .header__item-icon {
+    width: 40px;
+    height: 35px;
+  }
+  .container {
+    padding-inline: 32px;
+  }
+  .main__hero .main__hero-container {
+    display: flex;
+    gap: 32px;
+  }
+  .main__hero .main__hero-container .main__hero-block {
+    max-width: 685px;
+  }
+  .main__sponsors .main__sponsors-container .main__sponsors-sponsors {
+    display: flex;
+    gap: 168px;
+  }
+}
+@media (max-width: 1400px) {
+  header .header__nav .header__nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+  header .header__nav .header__nav-buttons .header__nav-button-login {
+    padding: 24px 40px;
+  }
+  header .header__nav .header__nav-list {
+    display: none;
+  }
+  header .header__nav .burger-typecheck {
+    position: relative;
+    display: block;
+    height: 25px;
+    width: 42px;
+  }
+  header .header__nav .burger-typecheck::after,
+  header .header__nav .burger-typecheck::before,
+  header .header__nav .burger-typecheck span {
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background-color: var(--secondary-color-white);
+    transition: var(--transition-duration);
+  }
+  header .header__nav .burger-typecheck::before {
+    content: "";
+    top: 0;
+  }
+  header .header__nav .burger-typecheck::after {
+    content: "";
+    bottom: 0;
+  }
+  header .header__nav .burger-typecheck span {
+    top: 12px;
+  }
+  header .header__nav #burger-toggle:checked ~ .burger-typecheck::after {
+    transform: rotate(45deg);
+    bottom: 12px;
+  }
+  header .header__nav #burger-toggle:checked ~ .burger-typecheck::before {
+    transform: rotate(-45deg);
+    top: 12px;
+  }
+  header .header__nav #burger-toggle:checked ~ .burger-typecheck span {
+    transform: rotate(-45deg);
+    top: 12px;
+  }
+  header .header__nav:has(#burger-toggle:checked) .header__burger-nav-list {
+    transform: translateY(0);
+  }
+  header .header__nav .header__burger-nav-list {
+    position: fixed;
+    left: 0;
+    right: 0;
+    background-color: var(--primary-color-dark-blue);
+    padding-top: 100px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    top: 0;
+    bottom: 0;
+    transition: var(--transition-duration);
+    transform: translateY(-100%);
+  }
+  header .header__nav .header__burger-item-link {
+    color: var(--secondary-color-white);
+    font-family: "DM Sans";
+    font-style: Medium;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 23px;
+    letter-spacing: 0%;
+  }
+  .main__management .main__management-container .main__management-project .main__project-block {
+    max-height: 448px;
+  }
+  .main__management .main__management-container .main__management-work .main__management-pictures .main__management-image-desktop-big {
+    min-width: 584px;
+  }
+  .main__customise .main__customise-container {
+    display: flex;
+    gap: 60px;
+  }
+  .main__customise .main__customise-block {
+    max-width: 670px;
+  }
+  .main__plan .main__plan-container .main__plan-info .main__plan-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 72px;
+    font-weight: 700;
+    line-height: 87px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__plan .main__plan-container .main__plan-info .main__plan-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__sponsors .main__sponsors-container .main__sponsors-sponsors {
+    display: flex;
+    gap: 84px;
+  }
+  .main__favorite .main__favorite-container .main__favorite-info .main__favorite-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 72px;
+    font-weight: 700;
+    line-height: 87px;
+    letter-spacing: -2%;
+    text-align: left;
+  }
+  .main__favorite .main__favorite-container .main__favorite-info .main__favorite-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: left;
+  }
+}
+@media (max-width: 1152px) {
+  .main__hero .main__hero-container .main__hero-block {
+    max-width: 526px;
+    width: 100%;
+    max-height: 350px;
+  }
+  .main__management .main__management-container .main__management-project .main__project-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 77px;
+    letter-spacing: -2%;
+    background-position: -5px 90px;
+  }
+  .main__management .main__management-container .main__management-project .main__project-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+  }
+  .main__management .main__management-container .main__management-project .main__project-block {
+    max-height: 328px;
+  }
+  .main__management .main__management-container .main__management-work .main__work-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 87px;
+    letter-spacing: -2%;
+    background-position: 140px 60px;
+  }
+  .main__management .main__management-container .main__management-work .main__work-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+  }
+  .main__extension .main__extension-container .main__extension-info .main__extension-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 77px;
+    letter-spacing: -2%;
+  }
+  .main__extension .main__extension-container .main__extension-info .main__extension-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+  }
+  .main__extension .main__extension-container .main__extension-block {
+    max-width: 459px;
+  }
+  .main__customise .main__customise-container {
+    display: flex;
+    gap: 60px;
+  }
+  .main__customise .main__customise-container .main__customise-info .main__customise-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 77px;
+    letter-spacing: -2%;
+    text-align: left;
+    background-position: -30px 90px;
+  }
+  .main__customise .main__customise-container .main__customise-info .main__customise-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+  }
+  .main__customise .main__customise-block {
+    max-width: 534px;
+    max-height: 400px;
+  }
+  .main__plan .main__plan-container .main__plan-info .main__plan-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 87px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__plan .main__plan-container .main__plan-info .main__plan-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__plan .main__plan-container .main__plan-plans .main__plan-box .main__box-list .main__box-icon,
+  .main__plan .main__plan-container .main__plan-plans .main__plan-box .main__box-list .main__box-icon-active {
+    min-width: 18px;
+    min-height: 18px;
+  }
+  .main__everywhere .main__everywhere-container {
+    display: flex;
+    align-items: flex-start;
+  }
+  .main__everywhere .main__everywhere-container .main__everywhere-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 77px;
+    letter-spacing: -2%;
+    text-align: left;
+  }
+  .main__everywhere .main__everywhere-container .main__everywhere-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: start;
+  }
+  .main__protect .main__protect-container .main__protect-info .main__protect-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 77px;
+    letter-spacing: -2%;
+    text-align: left;
+  }
+  .main__protect .main__protect-container .main__protect-info .main__protect-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: left;
+  }
+  .main__sponsors .main__sponsors-container .main__sponsors-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 77px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__sponsors .main__sponsors-container .main__sponsors-sponsors {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 84px;
+  }
+  .main__sponsors .main__sponsors-container .main__sponsors-sponsors .main__sponsor-image-apple {
+    max-width: 55px;
+  }
+  .main__favorite .main__favorite-container .main__favorite-info .main__favorite-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 87px;
+    letter-spacing: -2%;
+    text-align: left;
+  }
+  .main__favorite .main__favorite-container .main__favorite-info .main__favorite-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: left;
+  }
+}
+@media (max-width: 1600px) {
+  footer .footer__container .footer__start {
+    display: flex;
+    flex-direction: column;
+  }
+  footer .footer__container .footer__end {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  footer .footer__container .footer__end .footer__end-terms {
+    margin-bottom: 20px;
+  }
+}
+@media (max-width: 1000px) {
+  .main__clients .main__clients-container .main__clients-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 70px;
+    font-weight: 700;
+    line-height: 84px;
+    letter-spacing: 0%;
+    text-align: center;
+  }
+  .main__clients .main__clients-container .main__clients-boxs {
+    display: flex;
+    flex-direction: column;
+  }
+}
+@media (max-width: 768px) {
+  header .header-container {
+    display: flex;
+    gap: 100px;
+    padding-inline: 32px;
+  }
+  header .header-container .header__nav .header__nav-buttons .header__nav-button-login,
+  header .header-container .header__nav .header__nav-buttons .header__try-button {
+    display: none;
+  }
+  header .header-container .header__nav:has(#burger-toggle:checked) .header__burger-nav-list {
+    top: 60px;
+    bottom: 0;
+  }
+  .main__hero .main__hero-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+  }
+  .main__hero .main__hero-container .main__hero-info .main__hero-title {
+    text-align: center;
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 65px;
+    letter-spacing: -2%;
+  }
+  .main__hero .main__hero-container .main__hero-info .main__hero-text {
+    text-align: center;
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+  }
+  .main__hero .main__hero-container .main__hero-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .main__hero .main__hero-container .main__hero-block {
+    max-width: 551px;
+    max-height: 367px;
+  }
+  .main__management .main__management-container {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 100px;
+  }
+  .main__management .main__management-container .main__management-project {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 60px;
+  }
+  .main__management .main__management-container .main__management-project .main__management-project-info {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  }
+  .main__management .main__management-container .main__management-project .main__project-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 77px;
+    letter-spacing: -2%;
+    text-align: center;
+    background-position: -5px 90px;
+  }
+  .main__management .main__management-container .main__management-project .main__project-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__management .main__management-container .main__management-work {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 100px;
+  }
+  .main__management .main__management-container .main__management-work .main__work-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 87px;
+    letter-spacing: -2%;
+  }
+  .main__management .main__management-container .main__management-work .main__work-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+  }
+  .main__management .main__management-container .main__management-work .main__management-work-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .main__extension .main__extension-container {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+  }
+  .main__extension .main__extension-container .main__extension-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .main__extension .main__extension-container .main__extension-info .main__extension-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 77px;
+    letter-spacing: -2%;
+    background-position: 170px 45px;
+    text-align: center;
+  }
+  .main__extension .main__extension-container .main__extension-info .main__extension-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__extension .main__extension-container .main__extension-block {
+    max-width: 557px;
+  }
+  .main__customise .main__customise-container {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 60px;
+  }
+  .main__customise .main__customise-container .main__customise-info {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  }
+  .main__customise .main__customise-container .main__customise-info .main__customise-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 77px;
+    letter-spacing: -2%;
+    text-align: center;
+    background-position: -30px 90px;
+  }
+  .main__customise .main__customise-container .main__customise-info .main__customise-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__customise .main__customise-block {
+    max-width: 534px;
+    max-height: 400px;
+  }
+  .main__plan .main__plan-container .main__plan-info .main__plan-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 87px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__plan .main__plan-container .main__plan-info .main__plan-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__plan .main__plan-container .main__plan-plans {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .main__plan .main__plan-container .main__plan-plans .main__plan-box {
+    width: 470px;
+    padding: 80px 44px 80px 44px;
+    gap: 25px;
+    height: 660px;
+    scroll-snap-align: center;
+  }
+  .main__plan .main__plan-container .main__plan-plans .main__plan-box .main__box-list .main__box-icon,
+  .main__plan .main__plan-container .main__plan-plans .main__plan-box .main__box-list .main__box-icon-active {
+    min-width: 18px;
+    min-height: 18px;
+  }
+  .main__plan .main__plan-container .main__plan-plans .main__plan-box-active {
+    width: 470px;
+    padding: 80px 44px 80px 44px;
+    gap: 25px;
+    height: 710px;
+  }
+  .main__everywhere .main__everywhere-container {
+    display: flex;
+    align-items: flex-start;
+  }
+  .main__everywhere .main__everywhere-container .main__everywhere-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 77px;
+    letter-spacing: -2%;
+    text-align: left;
+  }
+  .main__everywhere .main__everywhere-container .main__everywhere-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: start;
+  }
+  .main__protect .main__protect-container {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 100px;
+  }
+  .main__protect .main__protect-container .main__protect-info {
+    display: flex;
+    align-items: center;
+  }
+  .main__protect .main__protect-container .main__protect-info .main__protect-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 77px;
+    letter-spacing: -2%;
+    text-align: left;
+  }
+  .main__protect .main__protect-container .main__protect-info .main__protect-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: left;
+    text-align: center;
+  }
+  .main__sponsors .main__sponsors-container .main__sponsors-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 77px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__sponsors .main__sponsors-container .main__sponsors-sponsors {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 84px;
+  }
+  .main__sponsors .main__sponsors-container .main__sponsors-sponsors .main__sponsor-image-apple {
+    max-width: 55px;
+  }
+  .main__favorite .main__favorite-container {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 100px;
+  }
+  .main__favorite .main__favorite-container .main__favorite-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .main__favorite .main__favorite-container .main__favorite-info .main__favorite-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 87px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__favorite .main__favorite-container .main__favorite-info .main__favorite-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__clients .main__clients-container .main__clients-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 65px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__clients .main__clients-container .main__clients-boxs {
+    display: flex;
+    flex-direction: column;
+  }
+  .main__clients .main__clients-container .main__clients-boxs .main__clients-box .main__client {
+    display: flex;
+    flex-direction: column;
+  }
+  .main__start .main__start-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .main__start .main__start-container .main__start-info .main__start-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 52px;
+    letter-spacing: 0%;
+    text-align: left;
+  }
+  .main__start .main__start-container .main__start-info .main__start-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 32px;
+    letter-spacing: -2%;
+    text-align: left;
+  }
+  .main__start .main__start-container .main__start-sales {
+    display: flex;
+    align-items: flex-start;
+  }
+  .main__start .main__start-container .main__start-sales .main__start-company {
+    display: flex;
+    flex-direction: column;
+  }
+  footer .footer__container .footer__start {
+    display: flex;
+    flex-direction: column;
+  }
+  footer .footer__container .footer__end {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  footer .footer__container .footer__end .footer__end-terms {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 20px;
+  }
+}
+@media (max-width: 500px) {
+  .main__plan .main__plan-container .main__plan-info .main__plan-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 87px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__plan .main__plan-container .main__plan-info .main__plan-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__plan .main__plan-container .main__plan-plans {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+  }
+  .main__plan .main__plan-container .main__plan-plans .main__plan-box {
+    max-width: 289px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 50px 0px rgba(0, 0, 0, 0.08);
+  }
+  .main__plan .main__plan-container .main__plan-plans .main__plan-box .main__plan-info .main__box-title {
+    font-family: "Inter";
+    font-style: Semi Bold;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 36px;
+    letter-spacing: 0%;
+    text-align: left;
+    background-image: none;
+  }
+  .main__plan .main__plan-container .main__plan-plans .main__plan-box .main__plan-info .main__box-price {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 44px;
+    letter-spacing: -2%;
+    text-align: left;
+  }
+  .main__plan .main__plan-container .main__plan-plans .main__plan-box .main__plan-info .main__box-text,
+  .main__plan .main__plan-container .main__plan-plans .main__plan-box .main__plan-info .main__box-text-active {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: -2%;
+    text-align: left;
+    margin: 0;
+  }
+  .main__plan .main__plan-container .main__plan-plans .main__plan-box .main__box-list .main__box-icon,
+  .main__plan .main__plan-container .main__plan-plans .main__plan-box .main__box-list .main__box-icon-active {
+    min-width: 18px;
+    min-height: 18px;
+  }
+}
+@media (max-width: 410px) {
+  header .header-container {
+    display: flex;
+    gap: 80px;
+    padding-inline: 32px;
+  }
+}
+@media (max-width: 380px) {
+  header .header-container {
+    display: flex;
+    gap: 60px;
+    padding-inline: 32px;
+  }
+}
+@media (max-width: 360px) {
+  header .header-container {
+    display: flex;
+    gap: 40px;
+    padding-inline: 32px;
+  }
+}
+@media (max-width: 340px) {
+  header .header-container {
+    display: flex;
+    gap: 20px;
+    padding-inline: 32px;
+  }
+}
+@media (max-width: 320px) {
+  header .header-container {
+    display: flex;
+    gap: 10px;
+    padding-inline: 16px;
+  }
+  .main__hero .main__hero-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    padding-inline: 16px;
+  }
+  .main__hero .main__hero-container .main__hero-info .main__hero-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-weight: 700;
+    line-height: 44px;
+    letter-spacing: -2%;
+    text-align: center;
+    font-size: 36px;
+  }
+  .main__hero .main__hero-container .main__hero-info .main__hero-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__hero .main__hero-container .main__hero-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .main__hero .main__hero-container .main__hero-block {
+    max-width: 286px;
+    max-height: 191px;
+  }
+  .main__management .main__management-container .main__management-project .main__project-block {
+    height: 177px;
+  }
+  .main__management .main__management-container .main__management-project .main__project-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 77px;
+    letter-spacing: -2%;
+  }
+  .main__management .main__management-container .main__management-project .main__project-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+  }
+  .main__management .main__management-container .main__management-work .main__work-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 87px;
+    letter-spacing: -2%;
+    background-position: 80px 40px;
+  }
+  .main__management .main__management-container .main__management-work .main__work-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+  }
+  .main__extension .main__extension-container {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+  }
+  .main__extension .main__extension-container .main__extension-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .main__extension .main__extension-container .main__extension-info .main__extension-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 77px;
+    letter-spacing: -2%;
+    background-position: 0px 120px;
+    text-align: center;
+  }
+  .main__extension .main__extension-container .main__extension-info .main__extension-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__extension .main__extension-container .main__extension-block {
+    max-width: 284px;
+    height: 198px;
+  }
+  .main__customise .main__customise-container {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 60px;
+  }
+  .main__customise .main__customise-container .main__customise-info {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  }
+  .main__customise .main__customise-container .main__customise-info .main__customise-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 77px;
+    letter-spacing: -2%;
+    text-align: center;
+    background-position: -30px 90px;
+  }
+  .main__customise .main__customise-container .main__customise-info .main__customise-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__customise .main__customise-block {
+    max-width: 288px;
+    max-height: 215px;
+  }
+  .main__everywhere .main__everywhere-container {
+    display: flex;
+    align-items: flex-start;
+  }
+  .main__everywhere .main__everywhere-container .main__everywhere-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 44px;
+    letter-spacing: -2%;
+    text-align: left;
+  }
+  .main__everywhere .main__everywhere-container .main__everywhere-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: left;
+  }
+  .main__protect .main__protect-container {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 100px;
+  }
+  .main__protect .main__protect-container .main__protect-info {
+    display: flex;
+    align-items: center;
+  }
+  .main__protect .main__protect-container .main__protect-info .main__protect-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 77px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__protect .main__protect-container .main__protect-info .main__protect-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: left;
+    text-align: center;
+  }
+  .main__sponsors .main__sponsors-container .main__sponsors-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 77px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__sponsors .main__sponsors-container .main__sponsors-sponsors {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 84px;
+  }
+  .main__sponsors .main__sponsors-container .main__sponsors-sponsors .main__sponsor-image-apple {
+    max-width: 55px;
+  }
+  .main__favorite .main__favorite-container {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 100px;
+  }
+  .main__favorite .main__favorite-container .main__favorite-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .main__favorite .main__favorite-container .main__favorite-info .main__favorite-title {
+    font-family: "Inter";
+    font-style: Bold;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 44px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+  .main__favorite .main__favorite-container .main__favorite-info .main__favorite-text {
+    font-family: "Inter";
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: center;
+  }
+}

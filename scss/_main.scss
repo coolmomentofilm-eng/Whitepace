@@ -1,0 +1,999 @@
+.main__hero {
+    background-color: var(--primary-color-dark-blue);
+    background-image: url(../images/lines.png);
+    background-repeat: no-repeat;
+    background-size: auto;
+
+    .main__hero-container {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+
+        .main__hero-info {
+            display: flex;
+            gap: 24px;
+            flex-direction: column;
+            align-items: flex-start;
+
+            .main__hero-title {
+                color: var(--secondary-color-white);
+                font-family: "Inter";
+                font-style: Bold;
+                font-size: 64px;
+                font-weight: 700;
+                line-height: 77px;
+                letter-spacing: -2%;
+            }
+
+            .main__hero-text {
+                color: var(--secondary-color-white);
+                font-family: "Inter";
+                font-style: Regular;
+                font-size: 18px;
+                font-weight: 400;
+                line-height: 30px;
+                letter-spacing: -2%;
+            }
+
+            .main__try-button {
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                padding: 16px 24px 16px 24px;
+                border-radius: var(--border-radius);
+                background-color: var(--primary-color-light-blue);
+                border: none;
+                margin-top: 36px;
+                font-family: "Inter";
+                font-style: Medium;
+                font-size: 18px;
+                font-weight: 500;
+                line-height: 23px;
+                letter-spacing: -2%;
+                color: var(--secondary-color-white);
+            }
+
+            .main__try-button:hover {
+                background-color: var(--primary-color-light-blue-hover);
+            }
+
+            .main__try-icon {
+                stroke: var(--secondary-color-white)
+            }
+        }
+
+        .main__hero-block {
+            background-color: var(--secondary-color-light-blue-alt);
+            height: 549px;
+            width: 100%;
+            max-width: 824px;
+        }
+
+    }
+}
+
+.main__management {
+    .main__management-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 100px;
+
+        .main__management-project {
+            display: flex;
+            flex-direction: row;
+            gap: 60px;
+            align-items: center;
+
+            .main__management-project-info {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 24px;
+            }
+
+            .main__project-title {
+                color: var(--secondary-color-black);
+                font-family: "Inter";
+                font-style: Bold;
+                font-size: 72px;
+                font-weight: 700;
+                line-height: 87px;
+                letter-spacing: -2%;
+                background-image: url(../images/text_underline1.png);
+                background-repeat: no-repeat;
+                background-position: 0px 115px;
+            }
+
+            .main__project-text {
+                color: var(--secondary-color-black);
+                font-family: "Inter";
+                font-style: Regular;
+                font-size: 18px;
+                font-weight: 400;
+                line-height: 30px;
+                letter-spacing: -2%;
+            }
+
+            .main__project-button {
+                color: var(--secondary-color-white);
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                padding: 20px 40px 20px 40px;
+                border-radius: var(--border-radius);
+                background-color: var(--primary-color-light-blue);
+                border: none;
+                margin-top: 36px;
+                font-family: "Inter";
+                font-style: Medium;
+                font-size: 18px;
+                font-weight: 500;
+                line-height: 23px;
+                letter-spacing: -2%;
+            }
+
+            .main__project-button:hover {
+                background-color: var(--primary-color-light-blue-hover);
+            }
+
+            .main__project-icon {
+                stroke: white;
+            }
+
+            .main__project-block {
+                background-color: var(--secondary-color-light-blue-alt);
+                height: 547px;
+                width: 100%;
+                max-width: 748px;
+            }
+        }
+
+        .main__management-work {
+            display: flex;
+            align-items: center;
+            gap: 100px;
+            flex-direction: row-reverse;
+
+            .main__management-work-info {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 25px;
+            }
+
+            .main__work-title {
+                color: var(--secondary-color-black);
+                font-family: "Inter";
+                font-style: Bold;
+                font-size: 72px;
+                font-weight: 700;
+                line-height: 87px;
+                letter-spacing: -2%;
+                background-image: url(../images/text_underline2.png);
+                background-repeat: no-repeat;
+                background-position: 180px 60px;
+
+            }
+
+            .main__work-text {
+                color: var(--secondary-color-black);
+                font-family: "Inter";
+                font-style: Regular;
+                font-size: 18px;
+                font-weight: 400;
+                line-height: 30px;
+                letter-spacing: -2%;
+            }
+
+            .main__project-button {
+                color: var(--secondary-color-white);
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                padding: 20px 40px 20px 40px;
+                border-radius: var(--border-radius);
+                background-color: var(--primary-color-light-blue);
+                border: none;
+                margin-top: 36px;
+                font-family: "Inter";
+                font-style: Medium;
+                font-size: 18px;
+                font-weight: 500;
+                line-height: 23px;
+                letter-spacing: -2%;
+            }
+
+            .main__project-button:hover {
+                background-color: var(--primary-color-light-blue-hover);
+            }
+
+            .main__project-icon {
+                stroke: var(--secondary-color-white)
+            }
+        }
+    }
+}
+
+.main__extension {
+    background-color: var(--primary-color-dark-blue);
+
+    .main__extension-container {
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+        gap: 100px;
+
+        .main__extension-info {
+            display: flex;
+            align-items: flex-start;
+            flex-direction: column;
+            gap: 24px;
+
+            .main__extension-title {
+                color: var(--secondary-color-white);
+                font-family: "Inter";
+                font-style: Bold;
+                font-size: 72px;
+                font-weight: 700;
+                line-height: 87px;
+                letter-spacing: -2%;
+                background-image: url(../images/text_underline2.png);
+                background-repeat: no-repeat;
+                background-position: 245px 55px;
+            }
+
+            .main__extension-text {
+                color: var(--secondary-color-white);
+                font-family: "Inter";
+                font-style: Regular;
+                font-size: 18px;
+                font-weight: 400;
+                line-height: 30px;
+                letter-spacing: -2%;
+            }
+
+            .main__project-button {
+                color: var(--secondary-color-white);
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                padding: 20px 40px 20px 40px;
+                border-radius: var(--border-radius);
+                background-color: var(--primary-color-light-blue);
+                border: none;
+                margin-top: 36px;
+                font-family: "Inter";
+                font-style: Medium;
+                font-size: 18px;
+                font-weight: 500;
+                line-height: 23px;
+                letter-spacing: -2%;
+            }
+
+            .main__project-button:hover {
+                background-color: var(--primary-color-light-blue-hover);
+            }
+        }
+
+        .main__extension-block {
+            background-color: var(--secondary-color-light-blue-alt);
+            height: 479px;
+            width: 100%;
+            max-width: 686px;
+        }
+    }
+}
+
+.main__customise {
+    .main__customise-container {
+        display: flex;
+        align-items: center;
+        flex-direction: row-reverse;
+        gap: 100px;
+
+        .main__customise-info {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 24px;
+
+            .main__customise-title {
+                color: var(--secondary-color-black);
+                font-family: "Inter";
+                font-style: Bold;
+                font-size: 72px;
+                font-weight: 700;
+                line-height: 87px;
+                letter-spacing: -2%;
+                background-image: url(../images/text_underline3.png);
+                background-repeat: no-repeat;
+                background-position: -30px 114px;
+            }
+
+            .main__customise-text {
+                color: var(--secondary-color-black);
+                font-family: "Inter";
+                font-style: Regular;
+                font-size: 18px;
+                font-weight: 400;
+                line-height: 30px;
+                letter-spacing: -2%;
+            }
+
+            .main__project-button {
+                color: var(--secondary-color-white);
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                padding: 20px 40px 20px 40px;
+                border-radius: var(--border-radius);
+                background-color: var(--primary-color-light-blue);
+                border: none;
+                margin-top: 36px;
+                font-family: "Inter";
+                font-style: Medium;
+                font-size: 18px;
+                font-weight: 500;
+                line-height: 23px;
+                letter-spacing: -2%;
+            }
+
+            .main__project-button:hover {
+                background-color: var(--primary-color-light-blue-hover);
+            }
+        }
+
+        .main__customise-block {
+            background-color: var(--secondary-color-light-blue-alt);
+            height: 532px;
+            width: 100%;
+            max-width: 714px;
+        }
+
+    }
+}
+
+.main__plan {
+    .main__plan-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 60px;
+
+        .main__plan-info {
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            gap: 24px;
+
+            .main__plan-title {
+                color: var(--secondary-color-black);
+                font-family: "Inter";
+                font-style: Bold;
+                font-size: 72px;
+                font-weight: 700;
+                line-height: 87px;
+                letter-spacing: -2%;
+                background-image: url(../images/text_underline4.png);
+                background-repeat: no-repeat;
+                background-position: 270px 60px;
+            }
+
+            .main__plan-text {
+                color: var(--secondary-color-black);
+                font-family: "Inter";
+                font-style: Regular;
+                font-size: 18px;
+                font-weight: 400;
+                line-height: 30px;
+                letter-spacing: -2%;
+            }
+        }
+
+        .main__plan-plans {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+
+            .main__plan-box {
+                border: 1px solid var(--secondary-color-light-yellow);
+                border-radius: 10px;
+                padding: 40px 44px;
+                box-shadow: var(--shadow);
+
+                .main__box-button {
+                    padding: 16px 40px;
+                    border-color: var(--secondary-color-light-yellow);
+                    background-color: inherit;
+                    color: var(--secondary-color-black);
+                    font-family: "Inter";
+                    font-style: Medium;
+                    font-size: 16px;
+                    font-weight: 500;
+                    line-height: 19px;
+                    letter-spacing: -2%;
+                    margin-top: 25px;
+                    border-radius: var(--border-radius);
+                }
+
+                .main__box-button:hover {
+                    background-color: var(--secondary-color-light-yellow-hover);
+                }
+
+                .main__plan-info {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: flex-start;
+                    gap: 25px;
+
+                    .main__box-title {
+                        color: var(--secondary-color-black);
+                        font-family: "Inter";
+                        font-style: Semi Bold;
+                        font-size: 24px;
+                        font-weight: 600;
+                        line-height: 36px;
+                        letter-spacing: 0%;
+                    }
+
+                    .main__box-price {
+                        color: var(--secondary-color-black);
+                        font-family: "Inter";
+                        font-style: Bold;
+                        font-size: 36px;
+                        font-weight: 700;
+                        line-height: 44px;
+                        letter-spacing: -2%;
+                    }
+
+                    .main__box-text {
+                        color: var(--secondary-color-black);
+                        font-family: "Inter";
+                        font-style: Medium;
+                        font-size: 18px;
+                        font-weight: 500;
+                        line-height: 23px;
+                        letter-spacing: -2%;
+                        margin-bottom: 25px;
+                    }
+                }
+
+                .main__box-list {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 28px;
+
+                    .main__box-item {
+                        display: flex;
+                        flex-direction: row;
+                        align-items: center;
+                        gap: 19px;
+
+                        .main__box-span {
+                            color: var(--secondary-color-black);
+                            font-family: "Inter";
+                            font-style: Regular;
+                            font-size: 16px;
+                            font-weight: 400;
+                            line-height: 20px;
+                            letter-spacing: -2%;
+                        }
+
+                        .main__box-icon {
+                            stroke: var(--secondary-color-black);
+                        }
+
+                    }
+                }
+            }
+
+            .main__plan-box-active {
+                background-color: var(--primary-color-dark-blue);
+                color: var(--secondary-color-white);
+                padding: 80px 44px;
+
+                .main__box-button-active {
+                    padding: 16px 40px;
+                    border: none;
+                    background-color: var(--primary-color-light-blue);
+                    color: var(--secondary-color-white);
+                    font-family: "Inter";
+                    font-style: Medium;
+                    font-size: 16px;
+                    font-weight: 500;
+                    line-height: 19px;
+                    letter-spacing: -2%;
+                    margin-top: 25px;
+                    border-radius: var(--border-radius);
+                }
+
+                .main__box-button-active:hover {
+                    background-color: var(--primary-color-light-blue-hover);
+                }
+
+                .main__box-title-active {
+                    color: var(--secondary-color-white);
+                    font-family: "Inter";
+                    font-style: Semi Bold;
+                    font-size: 24px;
+                    font-weight: 600;
+                    line-height: 36px;
+                    letter-spacing: 0%;
+                }
+
+                .main__box-price-active {
+                    color: var(--secondary-color-light-yellow);
+                    font-family: "Inter";
+                    font-style: Bold;
+                    font-size: 36px;
+                    font-weight: 700;
+                    line-height: 44px;
+                    letter-spacing: -2%;
+                }
+
+                .main__box-text-active {
+                    color: var(--secondary-color-white);
+                    font-family: "Inter";
+                    font-style: Medium;
+                    font-size: 18px;
+                    font-weight: 500;
+                    line-height: 23px;
+                    letter-spacing: -2%;
+                    margin-bottom: 25px;
+                }
+
+                .main__box-list {
+                    .main__box-item {
+                        .main__box-span-active {
+                            color: var(--secondary-color-white);
+                            font-family: "Inter";
+                            font-style: Medium;
+                            font-size: 18px;
+                            font-weight: 500;
+                            line-height: 23px;
+                            letter-spacing: -2%;
+                        }
+
+                        .main__box-icon-active {
+                            stroke: var(--secondary-color-light-yellow);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.main__everywhere {
+    background-color: var(--primary-color-dark-blue);
+    background-image: url(../images/background-everywhere.png);
+    background-repeat: no-repeat;
+    background-position: -270px -70px;
+
+    .main__everywhere-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 24px;
+
+
+        .main__everywhere-title {
+            color: var(--secondary-color-white);
+            font-family: "Inter";
+            font-style: Bold;
+            font-size: 72px;
+            font-weight: 700;
+            line-height: 87px;
+            letter-spacing: -2%;
+            background-image: url(../images/text_underline-blue.png);
+            background-repeat: no-repeat;
+            background-position: 700px 65px
+        }
+
+        .main__everywhere-text {
+            color: var(--secondary-color-white);
+            font-family: "Inter";
+            font-style: Regular;
+            font-size: 18px;
+            font-weight: 400;
+            line-height: 30px;
+            letter-spacing: -2%;
+            text-align: center;
+        }
+
+        .main__everywhere-button {
+            color: var(--secondary-color-white);
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            padding: 20px 40px 20px 40px;
+            border-radius: var(--border-radius);
+            background-color: var(--primary-color-light-blue);
+            border: none;
+            margin-top: 36px;
+            font-family: "Inter";
+            font-style: Medium;
+            font-size: 18px;
+            font-weight: 500;
+            line-height: 23px;
+            letter-spacing: -2%;
+        }
+
+        .main__everywhere-button:hover {
+            background-color: var(--primary-color-light-blue-hover);
+        }
+
+        .main__everywhere-icon {
+            stroke: var(--secondary-color-white)
+        }
+    }
+}
+
+.main__protect {
+    .main__protect-container {
+        display: flex;
+        align-items: center;
+
+        .main__protect-info {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 24px;
+
+            .main__protect-title {
+                color: var(--secondary-color-black);
+                font-family: "Inter";
+                font-style: Bold;
+                font-size: 72px;
+                font-weight: 700;
+                line-height: 87px;
+                letter-spacing: -2%;
+                background-image: url(../images/text_underline5.png);
+                background-repeat: no-repeat;
+                background-position: 200px 60px;
+            }
+
+            .main__protect-text {
+                color: var(--secondary-color-black);
+                font-family: "Inter";
+                font-style: Regular;
+                font-size: 18px;
+                font-weight: 400;
+                line-height: 30px;
+                letter-spacing: -2%;
+            }
+
+            .main__protect-button {
+                color: var(--secondary-color-white);
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                padding: 20px 40px 20px 40px;
+                border-radius: var(--border-radius);
+                background-color: var(--primary-color-light-blue);
+                border: none;
+                margin-top: 36px;
+                font-family: "Inter";
+                font-style: Medium;
+                font-size: 18px;
+                font-weight: 500;
+                line-height: 23px;
+                letter-spacing: -2%;
+            }
+
+            .main__protect-button:hover {
+                background-color: var(--primary-color-light-blue-hover);
+            }
+        }
+    }
+}
+
+.main__sponsors {
+    .main__sponsors-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 100px;
+
+        .main__sponsors-title {
+            color: var(--secondary-color-black);
+            font-family: "Inter";
+            font-style: Bold;
+            font-size: 72px;
+            font-weight: 700;
+            line-height: 87px;
+            letter-spacing: -2%;
+            background-image: url(../images/text_underline5.png);
+            background-repeat: no-repeat;
+            background-position: 130px 60px;
+        }
+
+        .main__sponsors-sponsors {
+            display: flex;
+            gap: 215px;
+        }
+    }
+}
+
+.main__favorite {
+    background-color: var(--primary-color-dark-blue);
+    background-image: url(../images/lines.png);
+    background-repeat: no-repeat;
+    background-position: 0px 80px;
+
+    .main__favorite-container {
+        display: flex;
+        flex-direction: row-reverse;
+        gap: 100px;
+        align-items: center;
+
+        .main__favorite-info {
+            display: flex;
+            gap: 24px;
+            flex-direction: column;
+            align-items: flex-start;
+
+            .main__favorite-title {
+                color: var(--secondary-color-white);
+                font-family: "Inter";
+                font-style: Bold;
+                font-size: 72px;
+                font-weight: 700;
+                line-height: 87px;
+                letter-spacing: -2%;
+            }
+
+            .main__favorite-text {
+                color: var(--secondary-color-white);
+                font-family: "Inter";
+                font-style: Regular;
+                font-size: 18px;
+                font-weight: 400;
+                line-height: 30px;
+                letter-spacing: -2%;
+            }
+        }
+
+        .main__favorite-button {
+            color: var(--secondary-color-white);
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            padding: 20px 40px 20px 40px;
+            border-radius: var(--border-radius);
+            background-color: var(--primary-color-light-blue);
+            border: none;
+            margin-top: 36px;
+            font-family: "Inter";
+            font-style: Medium;
+            font-size: 18px;
+            font-weight: 500;
+            line-height: 23px;
+            letter-spacing: -2%;
+        }
+
+        .main__favorite-button:hover {
+            background-color: var(--primary-color-light-blue-hover);
+        }
+    }
+}
+
+.main__clients {
+    .main__clients-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        .main__clients-title {
+            color: var(--secondary-color-black);
+            font-family: "Inter";
+            font-style: Bold;
+            font-size: 70px;
+            font-weight: 700;
+            line-height: 84px;
+            letter-spacing: 0%;
+            margin-bottom: 60px;
+        }
+
+        .main__clients-boxs {
+            display: flex;
+            gap: 32px;
+
+            .main__clients-box {
+                background-color: var(--primary-color-light-blue);
+                padding: 60px 40px;
+                display: flex;
+                flex-direction: column;
+                gap: 100px;
+                border-radius: 10px;
+                box-shadow: var(--shadow-client);
+
+                .main__clients-info {
+                    display: flex;
+                    gap: 32px;
+                    flex-direction: column;
+                    border-bottom: 1px solid var(--secondary-color-white);
+                    padding-bottom: 40px;
+
+                    .main__clients-text {
+                        color: var(--secondary-color-white);
+                        font-family: "Inter";
+                        font-style: Regular;
+                        font-size: 18px;
+                        font-weight: 400;
+                        line-height: 30px;
+                        letter-spacing: -2%;
+                    }
+
+                    .main__client-image {
+                        stroke: var(--secondary-color-white);
+                        fill: var(--secondary-color-white);
+                    }
+                }
+
+                .main__client {
+                    display: flex;
+                    gap: 42px;
+
+                    .main__client-img {
+                        max-width: 95px;
+                        max-height: 95px;
+                    }
+
+                    .main__client-information {
+                        display: flex;
+                        gap: 15px;
+                        flex-direction: column;
+
+                        .main__client-name {
+                            color: var(--secondary-color-black);
+                            font-family: "Inter";
+                            font-style: Semi Bold;
+                            font-size: 24px;
+                            font-weight: 600;
+                            line-height: 36px;
+                            letter-spacing: 0%;
+                        }
+
+                        .main__client-text {
+                            color: var(--secondary-color-white);
+                            font-family: "Inter";
+                            font-style: Regular;
+                            font-size: 16px;
+                            font-weight: 400;
+                            line-height: 20px;
+                            letter-spacing: -2%;
+                        }
+                    }
+                }
+            }
+
+            .main__clients-box:hover {
+                background-color: var(--secondary-color-white);
+
+                .main__clients-info {
+                    border-bottom: 1px solid var(--secondary-color-black);
+
+                    .main__clients-text {
+                        color: var(--secondary-color-dark);
+                        font-family: "Inter";
+                        font-style: Regular;
+                        font-size: 18px;
+                        font-weight: 400;
+                        line-height: 30px;
+                        letter-spacing: -2%;
+                    }
+
+                    .main__client-image {
+                        stroke: var(--primary-color-dark-blue);
+                        fill: var(--primary-color-dark-blue);
+                    }
+                }
+
+                .main__client {
+                    .main__client-information {
+                        .main__client-text {
+                            color: var(--secondary-color-black);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.main__start {
+    background-color: var(--primary-color-dark-blue);
+
+    .main__start-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        .main__start-info {
+            display: flex;
+            gap: 24px;
+            align-items: center;
+            flex-direction: column;
+
+            .main__start-title {
+                color: var(--secondary-color-white);
+                font-family: "Inter";
+                font-style: Bold;
+                font-size: 72px;
+                font-weight: 700;
+                line-height: 87px;
+                letter-spacing: -2%;
+            }
+
+            .main__start-text {
+                color: var(--secondary-color-white);
+                font-family: "Inter";
+                font-style: Regular;
+                font-size: 24px;
+                font-weight: 400;
+                line-height: 32px;
+                letter-spacing: -2%;
+            }
+        }
+
+        .main__start-sales {
+            display: flex;
+            gap: 40px;
+            flex-direction: column;
+            align-items: center;
+
+            .main__start-company {
+                display: flex;
+                gap: 40px;
+                flex-direction: row;
+
+
+
+                .main__start-icon {
+                    fill: var(--secondary-color-white);
+                    stroke: var(--secondary-color-white);
+                }
+            }
+
+            .main__start-button {
+                color: var(--secondary-color-white);
+                font-family: "Inter";
+                font-style: Medium;
+                font-size: 18px;
+                font-weight: 500;
+                line-height: 23px;
+                letter-spacing: -2%;
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                padding: 20px 40px 20px 40px;
+                border-radius: var(--border-radius);
+                background-color: var(--primary-color-light-blue);
+                border: none;
+                margin-top: 40px;
+            }
+
+            .main__start-button:hover {
+                background-color: var(--primary-color-light-blue-hover);
+            }
+
+            .main__start-ad {
+                color: var(--secondary-color-white);
+                font-family: "Inter";
+                font-style: Regular;
+                font-size: 24px;
+                font-weight: 400;
+                line-height: 32px;
+                letter-spacing: -2%;
+            }
+        }
+    }
+}

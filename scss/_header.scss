@@ -1,0 +1,152 @@
+header {
+    background-color: var(--primary-color-dark-blue);
+
+    .header-container {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px 0px;
+    }
+
+    .header__logo {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+
+        .header__logo-link {
+            color: var(--secondary-color-white);
+            font-family: "Inter";
+            font-style: Bold;
+            font-size: 28px;
+            font-weight: 700;
+            line-height: 34px;
+            letter-spacing: 0%;
+        }
+    }
+
+    .header__nav {
+        display: flex;
+        flex-direction: row;
+        gap: 55px;
+
+        // links
+
+        .header__nav-list {
+            display: flex;
+            flex-direction: row;
+            gap: 32px;
+
+            .header__nav-item {
+                display: flex;
+                gap: 10px;
+                flex-direction: row;
+                align-items: center;
+
+                .header__item-link {
+                    color: var(--secondary-color-white);
+                    font-family: "Inter";
+                    font-style: Medium;
+                    font-size: 18px;
+                    font-weight: 500;
+                    line-height: 23px;
+                    letter-spacing: 0%;
+                }
+            }
+        }
+
+        // buttons
+
+        .header__nav-buttons {
+            display: flex;
+            flex-direction: row;
+            gap: 24px;
+
+            .header__nav-button-login {
+                padding: 16px 40px 16px 40px;
+                border-radius: var(--border-radius);
+                background-color: var(--secondary-color-light-yellow);
+                border: none;
+                font-family: "Inter";
+                font-style: Medium;
+                font-size: 18px;
+                font-weight: 500;
+                line-height: 23px;
+                letter-spacing: -2%;
+            }
+
+            .header__try-button {
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                padding: 16px 24px 16px 24px;
+                border-radius: var(--border-radius);
+                background-color: var(--primary-color-light-blue);
+                border: none;
+                font-family: "Inter";
+                font-style: Medium;
+                font-size: 18px;
+                font-weight: 500;
+                line-height: 23px;
+                letter-spacing: -2%;
+                color: var(--secondary-color-white);
+            }
+
+            .header__try-button:hover {
+                background-color: var(--primary-color-light-blue-hover);
+            }
+
+            .header__nav-button-login:hover {
+                background-color: var(--secondary-color-light-yellow-hover);
+            }
+
+            .header__try-icon {
+                stroke: var(--secondary-color-white)
+            }
+        }
+        
+        // burger
+
+        .burger-typecheck {
+            display: none;
+        }
+
+        .header__burger-nav-list {
+            display: none;
+        }
+
+        #burger-toggle {
+            display: none;
+        }
+    }
+}
+
+.main__hero {
+    background-color: var(--primary-color-dark-blue);
+    background-image: url(../images/lines.png);
+    background-repeat: no-repeat;
+    background-size: auto;
+
+    .main__hero-container {
+        .main__hero-title {
+            color: var(--secondary-color-white);
+            font-family: "Inter";
+            font-style: Bold;
+            font-size: 64px;
+            font-weight: 700;
+            line-height: 77px;
+            letter-spacing: -2%;
+        }
+
+        .main__hero-text {
+            color: var(--secondary-color-white);
+            font-family: "Inter";
+            font-style: Regular;
+            font-size: 18px;
+            font-weight: 400;
+            line-height: 30px;
+            letter-spacing: -2%;
+        }
+    }
+}

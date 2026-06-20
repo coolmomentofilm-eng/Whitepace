@@ -1,0 +1,21 @@
+:root {
+    --primary-color-dark-blue: rgba(4, 56, 115, 1);
+    --primary-color-light-blue: rgba(79, 156, 249, 1);
+    --primary-color-light-blue-hover: rgb(105, 172, 254);
+    --secondary-color-light-yellow: rgba(255, 228, 146, 1);
+    --secondary-color-light-yellow-hover: rgb(254, 233, 169);
+    --secondary-color-light-blue-alt: rgba(167, 206, 252, 1);
+    --secondary-color-white: #FFFFFF;
+    --secondary-color-black: rgba(33, 37, 41, 1);
+
+    --border-radius-small: 6px;
+    --border-radius: 8px;
+    --border-radius-large: 10px;
+    --shadow: 0px 4px 50px 0px rgba(0, 0, 0, 0.08);
+    --shadow-client: 15px 10px 50px 0px rgba(0, 0, 0, 0.1);
+
+    --container-width: 1480px;
+    --container-padding-x: 20px;
+
+    --transition-duration: 0.2s;
+}

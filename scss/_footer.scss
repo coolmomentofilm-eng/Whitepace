@@ -1,0 +1,228 @@
+.footer {
+    background-color: var(--primary-color-dark-blue);
+
+    .footer__container {
+        display: flex;
+        color: var(--secondary-color-white);
+        flex-direction: column;
+        gap: 75px;
+
+        .footer__start {
+            display: flex;
+            gap: 100px;
+
+            .footer__details {
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+                width: 100%;
+                max-width: 205px;
+
+                .footer__logo {
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+
+                    .footer__logo-link {
+                        color: var(--secondary-color-white);
+                        font-family: "Inter";
+                        font-style: Bold;
+                        font-size: 28px;
+                        font-weight: 700;
+                        line-height: 34px;
+                        letter-spacing: 0%;
+                    }
+                }
+
+                .footer__text {
+                    color: var(--secondary-color-white);
+                    font-family: "Inter";
+                    font-style: Regular;
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 30px;
+                    letter-spacing: -2%;
+                }
+
+            }
+
+            .footer__details-product {
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+                width: 100%;
+                max-width: 205px;
+
+                .footer__product-title {
+                    font-family: "Inter";
+                    font-style: Bold;
+                    font-size: 18px;
+                    font-weight: 700;
+                    line-height: 22px;
+                    letter-spacing: -2%;
+                }
+
+                .footer__product-link {
+                    font-family: "Inter";
+                    font-style: Regular;
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 20px;
+                    letter-spacing: -2%;
+                }
+
+                .footer__product-link:hover {
+                    color: var(--secondary-color-light-yellow);
+                }
+            }
+
+            .footer__details-resources {
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+                width: 100%;
+                max-width: 205px;
+
+                .footer__resources-title {
+                    font-family: "Inter";
+                    font-style: Bold;
+                    font-size: 18px;
+                    font-weight: 700;
+                    line-height: 22px;
+                    letter-spacing: -2%;
+                }
+
+                .footer__resources-link {
+                    font-family: "Inter";
+                    font-style: Regular;
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 20px;
+                    letter-spacing: -2%;
+                }
+
+                .footer__resources-link:hover {
+                    color: var(--secondary-color-light-yellow);
+                }
+            }
+
+            .footer__details-company {
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+                width: 100%;
+                max-width: 205px;
+
+                .footer__company-title {
+                    font-family: "Inter";
+                    font-style: Bold;
+                    font-size: 18px;
+                    font-weight: 700;
+                    line-height: 22px;
+                    letter-spacing: -2%;
+                }
+
+                .footer__company-link {
+                    font-family: "Inter";
+                    font-style: Regular;
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 20px;
+                    letter-spacing: -2%;
+                }
+
+                .footer__company-link:hover {
+                    color: var(--secondary-color-light-yellow);
+                }
+            }
+
+            .footer__details-tryit {
+                display: flex;
+                flex-direction: column;
+                gap: 23px;
+                align-items: flex-start;
+
+                .footer__tryit-title {
+                    font-family: "Inter";
+                    font-style: Bold;
+                    font-size: 28px;
+                    font-weight: 700;
+                    line-height: 36px;
+                    letter-spacing: -2%;
+                }
+
+                .footer__tryit-text {
+                    font-family: "Inter";
+                    font-style: Regular;
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 20px;
+                    letter-spacing: -2%;
+                }
+
+                .footer__tryit-button {
+                    color: var(--secondary-color-white);
+                    display: flex;
+                    flex-direction: row;
+                    align-items: center;
+                    padding: 20px 40px 20px 40px;
+                    border-radius: var(--border-radius);
+                    background-color: var(--primary-color-light-blue);
+                    border: none;
+                    font-family: "Inter";
+                    font-style: Medium;
+                    font-size: 18px;
+                    font-weight: 500;
+                    line-height: 23px;
+                    letter-spacing: -2%;
+                }
+
+                .footer__tryit-button:hover {
+                    background-color: var(--primary-color-light-blue-hover);
+                }
+            }
+        }
+
+        .footer_breakline {
+            border: 1px solid rgba(46, 78, 115, 1);
+            width: 100%;
+            height: 2;
+        }
+
+        .footer__end {
+            display: flex;
+            justify-content: space-between;
+            padding-bottom: 32px;
+
+            .footer__end-terms {
+                display: flex;
+                gap: 60px;
+                align-items: center;
+
+                .footer__end-link {
+                    display: flex;
+                    align-items: center;
+                    gap: 5px;
+                    font-family: "Inter";
+                    font-style: Regular;
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 20px;
+                    letter-spacing: -2%;
+                }
+            }
+
+            .footer__end-links {
+                display: flex;
+                gap: 32px;
+                align-items: center;
+
+
+                .footer__end-icon {
+                    fill: white;
+                    stroke: white;
+                }
+            }
+        }
+    }
+}

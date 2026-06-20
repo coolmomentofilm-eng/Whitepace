@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Whitepace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="./style/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-container container">
+        <div class="header__logo">
+          <svg width="40px" height="30px" class="header__logo-icon">
+            <use href="./icons/symbol-defs.svg#icon-logo"></use>
+          </svg>
+          <a href="#" class="header__logo-link">whitepace</a>
+        </div>
+        <nav class="header__nav">
+          <ul class="header__nav-list">
+            <li class="header__nav-item">
+              <a href="#" class="header__item-link">Products</a>
+              <svg class="header__item-icon" width="30px" height="25px">
+                <use href="./icons/symbol-defs.svg#icon-down-Arrow"></use>
+              </svg>
+            </li>
+            <li class="header__nav-item">
+              <a href="#" class="header__item-link">Solutions</a>
+              <svg class="header__item-icon" width="30px" height="25px">
+                <use href="./icons/symbol-defs.svg#icon-down-Arrow"></use>
+              </svg>
+            </li>
+            <li class="header__nav-item">
+              <a href="#" class="header__item-link">Resources</a>
+              <svg class="header__item-icon" width="30px" height="25px">
+                <use href="./icons/symbol-defs.svg#icon-down-Arrow"></use>
+              </svg>
+            </li>
+            <li class="header__nav-item">
+              <a href="#" class="header__item-link">Pricing</a>
+              <svg class="header__item-icon" width="30px" height="25px">
+                <use href="./icons/symbol-defs.svg#icon-down-Arrow"></use>
+              </svg>
+            </li>
+          </ul>
+          <div class="header__nav-buttons">
+            <button class="header__nav-button-login" type="submit">
+              Login
+            </button>
+            <button class="header__try-button" type="submit">
+              Try Whitepace free
+              <svg class="header__try-icon" width="40px" height="40px">
+                <use href="./icons/symbol-defs.svg#icon-right-arrow-icon"></use>
+              </svg>
+            </button>
+            <input type="checkbox" id="burger-toggle" />
+            <label for="burger-toggle" class="burger-typecheck">
+              <span></span>
+            </label>
+          </div>
+
+          <ul class="header__burger-nav-list">
+            <li class="header__burger-nav-item">
+              <a href="#" class="header__burger-item-link">Products</a>
+            </li>
+            <li class="header__burger-nav-item">
+              <a href="#" class="header__burger-item-link">Solutions</a>
+            </li>
+            <li class="header__burger-nav-item">
+              <a href="#" class="header__burger-item-link">Resources</a>
+            </li>
+            <li class="header__burger-nav-item">
+              <a href="#" class="header__burger-item-link">Pricing</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="main">
+      <section class="main__hero">
+        <div class="main__hero-container container">
+          <div class="main__hero-info">
+            <h2 class="main__hero-title">Get More Done with whitepace</h2>
+            <p class="main__hero-text">
+              Project management software that enables your teams to
+              collaborate, plan, analyze and manage everyday tasks
+            </p>
+            <button class="main__try-button">
+              Try Whitepace free
+              <svg class="main__try-icon" width="40px" height="40px">
+                <use href="./icons/symbol-defs.svg#icon-right-arrow-icon"></use>
+              </svg>
+            </button>
+          </div>
+          <div class="main__hero-block"></div>
+        </div>
+      </section>
+      <section class="main__management">
+        <div class="main__management-container container">
+          <div class="main__management-project">
+            <div class="main__management-project-info">
+              <h1 class="main__project-title">
+                Project <br />
+                Management
+              </h1>
+              <p class="main__project-text">
+                Images, videos, PDFs and audio files are supported. Create math
+                expressions and diagrams directly from the app. Take photos with
+                the mobile app and save them to a note.
+              </p>
+              <button class="main__project-button button">
+                Get Started
+                <svg class="main__project-icon" width="40px" height="40px">
+                  <use
+                    href="./icons/symbol-defs.svg#icon-right-arrow-icon"
+                  ></use>
+                </svg>
+              </button>
+            </div>
+            <div class="main__project-block"></div>
+          </div>
+          <div class="main__management-work">
+            <div class="main__management-work-info">
+              <h1 class="main__work-title">Work together</h1>
+              <p class="main__work-text">
+                With whitepace, share your notes with your colleagues and
+                collaborate on them.You can also publish a note to the internet
+                and share the URL with others.
+              </p>
+              <button class="main__project-button button" type="submit">
+                Try it now
+                <svg class="main__project-icon" width="40px" height="40px">
+                  <use
+                    href="./icons/symbol-defs.svg#icon-right-arrow-icon"
+                  ></use>
+                </svg>
+              </button>
+            </div>
+            <picture class="main__management-pictures">
+              <source
+                srcset="./images/image-worktogether-320px.png"
+                media="(max-width: 320px)"
+                class="main__management-image-mobile"
+              />
+              <source
+                srcset="./images/image-worktogether-768px.png"
+                media="(max-width: 768px)"
+                class="main__management-image-tablet"
+              />
+              <source
+                srcset="./images/image-worktogether-1152px.png"
+                media="(max-width: 1152px)"
+                class="main__management-image-desktop"
+              />
+              <source
+                srcset="./images/image-worktogether-1400px.png"
+                media="(max-width: 1400px)"
+                class="main__management-image-desktop-big"
+              />
+              <img src="./images/image-worktogether.png" alt="" />
+            </picture>
+          </div>
+        </div>
+      </section>
+      <section class="main__extension">
+        <div class="main__extension-container container">
+          <div class="main__extension-info">
+            <h1 class="main__extension-title">Use as Extension</h1>
+            <p class="main__extension-text">
+              Use the web clipper extension, available on Chrome and Firefox, to
+              save web pages or take screenshots as notes.
+            </p>
+            <button class="main__project-button button">
+              Let's Go
+              <svg class="main__project-icon" width="40px" height="40px">
+                <use href="./icons/symbol-defs.svg#icon-right-arrow-icon"></use>
+              </svg>
+            </button>
+          </div>
+          <div class="main__extension-block"></div>
+        </div>
+      </section>
+      <section class="main__customise">
+        <div class="main__customise-container container">
+          <div class="main__customise-info">
+            <h1 class="main__customise-title">
+              Customise it <br />
+              your needs
+            </h1>
+            <p class="main__customise-text">
+              Customise the app with plugins, custom themes and multiple text
+              editors (Rich Text or Markdown). Or create your own scripts and
+              plugins using the Extension API.
+            </p>
+            <button class="main__project-button button">
+              Let's Go
+              <svg class="main__project-icon" width="40px" height="40px">
+                <use href="./icons/symbol-defs.svg#icon-right-arrow-icon"></use>
+              </svg>
+            </button>
+          </div>
+          <div class="main__customise-block"></div>
+        </div>
+      </section>
+      <section class="main__plan">
+        <div class="main__plan-container container">
+          <div class="main__plan-info">
+            <h1 class="main__plan-title">Choose Your Plan</h1>
+            <p class="main__plan-text">
+              Whether you want to get organized, keep your personal life on
+              track, or boost workplace productivity, Evernote has the right
+              plan for you.
+            </p>
+          </div>
+
+          <div class="main__plan-plans">
+            <div class="main__plan-box">
+              <div class="main__plan-info">
+                <h4 class="main__box-title">Free</h4>
+                <h3 class="main__box-price">$0</h3>
+                <p class="main__box-text">
+                  Capture ideas and find them quickly
+                </p>
+              </div>
+              <ul class="main__box-list">
+                <li class="main__box-item">
+                  <svg class="main__box-icon" width="18px" height="18px">
+                    <use href="./icons/symbol-defs.svg#icon-check"></use>
+                  </svg>
+                  <span class="main__box-span">Sync unlimited devices</span>
+                </li>
+                <li class="main__box-item">
+                  <svg class="main__box-icon" width="18px" height="18px">
+                    <use href="./icons/symbol-defs.svg#icon-check"></use>
+                  </svg>
+                  <span class="main__box-span">10 GB monthly uploads</span>
+                </li>
+                <li class="main__box-item">
+                  <svg class="main__box-icon" width="18px" height="18px">
+                    <use href="./icons/symbol-defs.svg#icon-check"></use>
+                  </svg>
+                  <span class="main__box-span">200 MB max. note size</span>
+                </li>
+                <li class="main__box-item">
+                  <svg class="main__box-icon" width="18px" height="18px">
+                    <use href="./icons/symbol-defs.svg#icon-check"></use>
+                  </svg>
+                  <span class="main__box-span"
+                    >Customize Home dashboard and access extra widgets</span
+                  >
+                </li>
+                <li class="main__box-item">
+                  <svg class="main__box-icon" width="18px" height="18px">
+                    <use href="./icons/symbol-defs.svg#icon-check"></use>
+                  </svg>
+                  <span class="main__box-span"
+                    >Connect primary Google Calendar account</span
+                  >
+                </li>
+                <li class="main__box-item">
+                  <svg class="main__box-icon" width="18px" height="18px">
+                    <use href="./icons/symbol-defs.svg#icon-check"></use>
+                  </svg>
+                  <span class="main__box-span"
+                    >Add due dates, reminders, and notifications to your tasks
+                  </span>
+                </li>
+              </ul>
+              <button class="main__box-button un-active-button">
+                Get Started
+              </button>
+            </div>
+            <div class="main__plan-box main__plan-box-active">
+              <div class="main__plan-info">
+                <h4 class="main__box-title-active">Personal</h4>
+                <h3 class="main__box-price-active">$11.99</h3>
+                <p class="main__box-text-active">
+                  Keep home and family on track
+                </p>
+              </div>
+              <ul class="main__box-list">
+                <li class="main__box-item">
+                  <svg class="main__box-icon-active" width="18px" height="18px">
+                    <use href="./icons/symbol-defs.svg#icon-check"></use>
+                  </svg>
+                  <span class="main__box-span-active"
+                    >Sync unlimited devices</span
+                  >
+                </li>
+                <li class="main__box-item">
+                  <svg class="main__box-icon-active" width="18px" height="18px">
+                    <use href="./icons/symbol-defs.svg#icon-check"></use>
+                  </svg>
+                  <span class="main__box-span-active"
+                    >10 GB monthly uploads</span
+                  >
+                </li>
+                <li class="main__box-item">
+                  <svg class="main__box-icon-active" width="18px" height="18px">
+                    <use href="./icons/symbol-defs.svg#icon-check"></use>
+                  </svg>
+                  <span class="main__box-span-active"
+                    >200 MB max. note size</span
+                  >
+                </li>
+                <li class="main__box-item">
+                  <svg class="main__box-icon-active" width="18px" height="18px">
+                    <use href="./icons/symbol-defs.svg#icon-check"></use>
+                  </svg>
+                  <span class="main__box-span-active"
+                    >Customize Home dashboard and access extra widgets</span
+                  >
+                </li>
+                <li class="main__box-item">
+                  <svg class="main__box-icon-active" width="18px" height="18px">
+                    <use href="./icons/symbol-defs.svg#icon-check"></use>
+                  </svg>
+                  <span class="main__box-span-active"
+                    >Connect primary Google Calendar account</span
+                  >
+                </li>
+                <li class="main__box-item">
+                  <svg class="main__box-icon-active" width="18px" height="18px">
+                    <use href="./icons/symbol-defs.svg#icon-check"></use>
+                  </svg>
+                  <span class="main__box-span-active"
+                    >Add due dates, reminders, and notifications to your tasks
+                  </span>
+                </li>
+              </ul>
+              <button class="main__box-button-active">Get Started</button>
+            </div>
+            <div class="main__plan-box">
+              <div class="main__plan-info">
+                <h4 class="main__box-title">Organization</h4>
+                <h3 class="main__box-price">$49.99</h3>
+                <p class="main__box-text">
+                  Capture ideas and find them quickly
+                </p>
+              </div>
+              <ul class="main__box-list">
+                <li class="main__box-item">
+                  <svg class="main__box-icon" width="18px" height="18px">
+                    <use href="./icons/symbol-defs.svg#icon-check"></use>
+                  </svg>
+                  <span class="main__box-span">Sync unlimited devices</span>
+                </li>
+                <li class="main__box-item">
+                  <svg class="main__box-icon" width="18px" height="18px">
+                    <use href="./icons/symbol-defs.svg#icon-check"></use>
+                  </svg>
+                  <span class="main__box-span">10 GB monthly uploads</span>
+                </li>
+                <li class="main__box-item">
+                  <svg class="main__box-icon" width="18px" height="18px">
+                    <use href="./icons/symbol-defs.svg#icon-check"></use>
+                  </svg>
+                  <span class="main__box-span">200 MB max. note size</span>
+                </li>
+                <li class="main__box-item">
+                  <svg class="main__box-icon" width="18px" height="18px">
+                    <use href="./icons/symbol-defs.svg#icon-check"></use>
+                  </svg>
+                  <span class="main__box-span"
+                    >Customize Home dashboard and access extra widgets</span
+                  >
+                </li>
+                <li class="main__box-item">
+                  <svg class="main__box-icon" width="18px" height="18px">
+                    <use href="./icons/symbol-defs.svg#icon-check"></use>
+                  </svg>
+                  <span class="main__box-span"
+                    >Connect primary Google Calendar account</span
+                  >
+                </li>
+                <li class="main__box-item">
+                  <svg class="main__box-icon" width="18px" height="18px">
+                    <use href="./icons/symbol-defs.svg#icon-check"></use>
+                  </svg>
+                  <span class="main__box-span"
+                    >Add due dates, reminders, and notifications to your tasks
+                  </span>
+                </li>
+              </ul>
+              <button class="main__box-button un-active-button">
+                Get Started
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="main__everywhere">
+        <div class="main__everywhere-container container">
+          <h1 class="main__everywhere-title">Your work, everywhere you are</h1>
+          <p class="main__everywhere-text">
+            Access your notes from your computer, phone or tablet by
+            synchronising with various services, including whitepace, Dropbox
+            and OneDrive. The app is available on Windows, macOS, Linux, Android
+            and iOS. A terminal app is also available!
+          </p>
+          <button class="main__everywhere-button button">
+            Try Taskey
+            <svg class="main__everywhere-icon" width="40px" height="40px">
+              <use href="./icons/symbol-defs.svg#icon-right-arrow-icon"></use>
+            </svg>
+          </button>
+        </div>
+      </section>
+      <section class="main__protect">
+        <div class="main__protect-container container">
+          <div class="main__protect-info">
+            <h1 class="main__protect-title">100% your data</h1>
+            <p class="main__protect-text">
+              The app is open source and your notes are saved to an open format,
+              so you'll always have access to them. Uses End-To-End Encryption
+              (E2EE) to secure your notes and ensure no-one but yourself can
+              access them.
+            </p>
+            <button class="main__protect-button">
+              Read more
+              <svg class="main__protect-icon" width="40px" height="40px">
+                <use href="./icons/symbol-defs.svg#icon-right-arrow-icon"></use>
+              </svg>
+            </button>
+          </div>
+          <picture class="main__management-pictures">
+            <source
+              srcset="./images/image-protect-320px.png"
+              media="(max-width: 320px)"
+              class="main__protect-image-mobile"
+            />
+            <source
+              srcset="./images/image-protect-768px.png"
+              media="(max-width: 768px)"
+              class="main__protect-image-tablet"
+            />
+            <source
+              srcset="./images/image-protect-1152px.png"
+              media="(max-width: 1152px)"
+              class="main__protect-image-desktop"
+            />
+            <img src="./images/image-protect.png" alt="" />
+          </picture>
+        </div>
+      </section>
+      <section class="main__sponsors">
+        <div class="main__sponsors-container container">
+          <h1 class="main__sponsors-title">Our sponsors</h1>
+          <div class="main__sponsors-sponsors">
+            <img
+              src="./images/sponsors/apple.png"
+              alt=""
+              class="main__sponsor-image main__sponsor-image-apple"
+            />
+            <img
+              src="./images/sponsors/microsoft.png"
+              alt=""
+              class="main__sponsor-image"
+            />
+            <img
+              src="./images/sponsors/slack.png"
+              alt=""
+              class="main__sponsor-image"
+            />
+            <img
+              src="./images/sponsors/google.png"
+              alt=""
+              class="main__sponsor-image"
+            />
+          </div>
+        </div>
+      </section>
+      <section class="main__favorite">
+        <div class="main__favorite-container container">
+          <div class="main__favorite-info">
+            <h1 class="main__favorite-title">
+              Work with Your Favorite Apps Using whitepace
+            </h1>
+            <p class="main__favorite-text">
+              Whitepace teams up with your favorite software. Integrate with
+              over 1000+ apps with Zapier to have all the tools you need for
+              your project success.
+            </p>
+            <button class="main__favorite-button">
+              Read more
+              <svg class="main__favorite-icon" width="40px" height="40px">
+                <use href="./icons/symbol-defs.svg#icon-right-arrow-icon"></use>
+              </svg>
+            </button>
+          </div>
+
+          <picture class="main__management-pictures">
+            <source
+              srcset="./images/image-favourite-320px.png"
+              media="(max-width: 320px)"
+              class="main__favourite-image-mobile"
+            />
+            <source
+              srcset="./images/image-favourite-768px.png"
+              media="(max-width: 768px)"
+              class="main__favourite-image-tablet"
+            />
+            <source
+              srcset="./images/image-favourite-1152px.png"
+              media="(max-width: 1152px)"
+              class="main__favourite-image-desktop"
+            />
+            <source
+              srcset="./images/image-favourite-1400px.png"
+              media="(max-width: 1152px)"
+              class="main__favourite-image-desktop-big"
+            />
+            <img
+              src="./images/image-favourite.png"
+              alt=""
+              class="main__favorite-image"
+            />
+          </picture>
+        </div>
+      </section>
+      <section class="main__clients">
+        <div class="main__clients-container container">
+          <h1 class="main__clients-title">What Our Clients Says</h1>
+          <div class="main__clients-boxs">
+            <div class="main__clients-box">
+              <div class="main__clients-info">
+                <svg width="85px" height="62px" class="main__client-image">
+                  <use href="./images/clients-cavs.svg"></use>
+                </svg>
+                <p class="main__clients-text">
+                  Whitepate is designed as a collaboration tool for businesses
+                  that is a full project management solution.
+                </p>
+              </div>
+              <div class="main__client">
+                <img
+                  src="./images/clients/first-client.png"
+                  alt="client"
+                  class="main__client-img"
+                />
+                <div class="main__client-information">
+                  <h1 class="main__client-name">Oberon Shaw, MCH</h1>
+                  <p class="main__client-text">
+                    Head of Talent Acquisition, North America
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="main__clients-box">
+              <div class="main__clients-info">
+                <svg width="85px" height="62px" class="main__client-image">
+                  <use href="./images/clients-cavs.svg"></use>
+                </svg>
+                <p class="main__clients-text">
+                  Whitepate is designed as a collaboration tool for businesses
+                  that is a full project management solution.
+                </p>
+              </div>
+              <div class="main__client">
+                <img
+                  src="./images/clients/second-client.png"
+                  alt="client"
+                  class="main__client-img"
+                />
+                <div class="main__client-information">
+                  <h1 class="main__client-name">Oberon Shaw, MCH</h1>
+                  <p class="main__client-text">
+                    Head of Talent Acquisition, North America
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="main__clients-box">
+              <div class="main__clients-info">
+                <svg width="85px" height="62px" class="main__client-image">
+                  <use href="./images/clients-cavs.svg"></use>
+                </svg>
+                <p class="main__clients-text">
+                  Whitepate is designed as a collaboration tool for businesses
+                  that is a full project management solution.
+                </p>
+              </div>
+              <div class="main__client">
+                <img
+                  src="./images/clients/third-client.png"
+                  alt="client"
+                  class="main__client-img"
+                />
+                <div class="main__client-information">
+                  <h1 class="main__client-name">Oberon Shaw, MCH</h1>
+                  <p class="main__client-text">
+                    Head of Talent Acquisition, North America
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="main__start">
+        <div class="main__start-container container">
+          <div class="main__start-info">
+            <h1 class="main__start-title">Try Whitepace today</h1>
+            <p class="main__start-text">
+              Get started for free. Add your whole team as your needs grow.
+            </p>
+          </div>
+          <div class="main__start-sales">
+            <button class="main__start-button button">
+              Try Taskey free
+              <svg class="main__start-icon" width="40px" height="40px">
+                <use href="./icons/symbol-defs.svg#icon-right-arrow-icon"></use>
+              </svg>
+            </button>
+            <p class="main__start-ad">On a big team? Contact sales</p>
+            <div class="main__start-company">
+              <svg width="60px" height="60px" class="main__start-icon">
+                <use href="./icons/symbol-defs.svg#icon-apple-black-logo"></use>
+              </svg>
+              <svg width="60px" height="60px" class="main__start-icon">
+                <use href="./icons/symbol-defs.svg#icon-windows-logo"></use>
+              </svg>
+              <svg width="60px" height="60px" class="main__start-icon">
+                <use href="./icons/symbol-defs.svg#icon-android-logo"></use>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer__container container">
+        <div class="footer__start">
+          <div class="footer__details">
+            <div class="footer__logo">
+              <svg width="40px" height="30px" class="footer__logo-icon">
+                <use href="./icons/symbol-defs.svg#icon-logo"></use>
+              </svg>
+              <a href="#" class="footer__logo-link">whitepace</a>
+            </div>
+            <p class="footer__text">
+              whitepace was created for the new ways we live and work. We make a
+              better workspace around the world
+            </p>
+          </div>
+          <div class="footer__details-product">
+            <p class="footer__product-title">Product</p>
+            <a href="" class="footer__product-link">Overview</a>
+            <a href="" class="footer__product-link">Pricing</a>
+            <a href="" class="footer__product-link">Customer stories</a>
+          </div>
+          <div class="footer__details-resources">
+            <p class="footer__resources-title">Resources</p>
+            <a href="" class="footer__resources-link">Blog</a>
+            <a href="" class="footer__resources-link">Guides & tutorials</a>
+            <a href="" class="footer__resources-link">Help center</a>
+          </div>
+          <div class="footer__details-company">
+            <p class="footer__company-title">Company</p>
+            <a href="" class="footer__company-link">About us</a>
+            <a href="" class="footer__company-link">Careers</a>
+            <a href="" class="footer__company-link">Media kit</a>
+          </div>
+          <div class="footer__details-tryit">
+            <h5 class="footer__tryit-title">Try It Today</h5>
+            <p class="footer__tryit-text">
+              Get started for free.Add your whole team as your needs grow.
+            </p>
+            <button class="footer__tryit-button">
+              Start today
+              <svg class="footer__tryit-icon" width="40px" height="40px">
+                <use href="./icons/symbol-defs.svg#icon-right-arrow-icon"></use>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <br class="footer_breakline" />
+        <div class="footer__end">
+          <div class="footer__end-terms">
+            <a href="" class="footer__end-link"
+              ><svg class="footer__end-lang" width="19px" height="19px">
+                <use href="./icons/planet.svg"></use>
+              </svg>
+              English
+              <svg class="footer__end-icon" width="40px" height="40px">
+                <use
+                  href="./icons/symbol-defs.svg#icon-down-Arrow"
+                ></use></svg></a
+            ><a href="" class="footer__end-link">Terms & privacy</a
+            ><a href="" class="footer__end-link">Security</a
+            ><a href="" class="footer__end-link">Status</a
+            ><a href="" class="footer__end-link">&copy;2021 Whitepace LLC.</a>
+          </div>
+          <div class="footer__end-links">
+            <a href="" class="footer__end-link"
+              ><svg class="footer__end-icon" width="17px" height="17px">
+                <use href="./icons/symbol-defs.svg#icon-facebook"></use></svg
+            ></a>
+            <a href="" class="footer__end-link"
+              ><svg class="footer__end-icon" width="17px" height="17px">
+                <use href="./icons/symbol-defs.svg#icon-twitter"></use></svg
+            ></a>
+            <a href="" class="footer__end-link"
+              ><svg class="footer__end-icon" width="17px" height="17px">
+                <use href="./icons/symbol-defs.svg#icon-linkedin"></use></svg
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
